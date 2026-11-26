@@ -20,6 +20,7 @@
   #vkv = pkgs.callPackage ./pkgs/vkv {};
   unregistry = pkgs.callPackage ./pkgs/unregistry {};
   ygg-manager = pkgs.callPackage ./pkgs/ygg-manager {};
+  swamp = pkgs.callPackage ./pkgs/swamp {};
   # some-qt5-package = pkgs.libsForQt5.callPackage ./pkgs/some-qt5-package { };
   # ...
 }
