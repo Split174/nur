@@ -14,7 +14,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://share.jipok.ru/jbx.zip";
-    hash = "sha256-uxZiGPPklDPsK1GYHO3+olUk2+AE5Su8wVvg7mSVrXM=";
+    hash = "sha256-ocKJuSr9mzqoAa+QOdG0b6xtOjm7ky5G2JL7r7vOBK8=";
   };
 
   sourceRoot = ".";
