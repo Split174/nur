@@ -15,6 +15,7 @@
   dnsr = pkgs.callPackage ./pkgs/dnsr {};
   kgb = pkgs.callPackage ./pkgs/kgb {};
   jauth = pkgs.callPackage ./pkgs/jauth {};
+  jbx = pkgs.callPackage ./pkgs/jbx {};
   migration-assist = pkgs.callPackage ./pkgs/migration-assist {};
   secure-keepass-fuse = pkgs.callPackage ./pkgs/secure-keepass-fuse {};
   #vkv = pkgs.callPackage ./pkgs/vkv {};

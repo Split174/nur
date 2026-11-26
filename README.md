@@ -25,6 +25,17 @@
 
 **My personal [NUR](https://github.com/nix-community/NUR) repository**
 
+## jbx
+
+Build the package for x86_64 Linux with `nix-build -A jbx`. It uses the upstream
+binary archive from `https://share.jipok.ru/jbx.zip`, pinned by its SHA-256.
+
+On NixOS, installing the package alone does not configure the privileged helper.
+Import `modules/jbx.nix` from this repository (also exported as `modules.jbx`)
+and set `programs.jbx.enable = true;` to install jbx and enable the setuid wrapper
+for `jbx-core`. The running kernel must have the BPF LSM enabled; check
+`/sys/kernel/security/lsm` for `bpf`.
+
 <!-- Remove this if you don't use github actions -->
 ![Build and populate cache](https://github.com/<YOUR-GITHUB-USER>/nur-packages/workflows/Build%20and%20populate%20cache/badge.svg)
 
